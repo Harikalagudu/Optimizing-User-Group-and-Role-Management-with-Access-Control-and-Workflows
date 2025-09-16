@@ -80,6 +80,4 @@ This ServiceNow project is designed to manage **projects and tasks** within an o
 
 ---
 
-## Screenshots
-- **Project Table:** ![Project Table](Screenshots/Project_Table.png)  
-- **Task Table 2:** ![Task Table](Screenshots/Task_Table_2.png) 
+
